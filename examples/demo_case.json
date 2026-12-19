@@ -1,0 +1,6 @@
+{
+  "config": "# Fictional demo zabbix_agent2.conf (RFC 5737 TEST-NET-1)\nServer=192.0.2.10\nServerActive=192.0.2.10:10052\nHostname=Web-01\nListenPort=10050\nLogFile=/var/log/zabbix/zabbix_agent2.log\nDebugLevel=3\n",
+  "log": "2026/01/15 10:00:01.123456 cannot send list of active checks to [192.0.2.10]: host [Web-01] not found\n2026/01/15 10:01:02.654321 active check configuration update from [192.0.2.10:10052] started to fail (cannot connect to [[192.0.2.10]:10052]: dial tcp 192.0.2.10:10052: connect: connection refused)\n",
+  "expect_hostname": "web-01",
+  "expect_server": "192.0.2.10"
+}
